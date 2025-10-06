@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Workout Plan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>My Weekly Workout Plan</h1>
+        <button id="reset-btn">Reset Week</button>
+    </header>
+
+    <main class="workout-grid">
+        <div class="day-card">
+            <h2>MONDAY</h2>
+            <h3>Push + Sprint</h3>
+            <ul>
+                <li><input type="checkbox" id="mon1"><label for="mon1">Warm-up: 5 min jog + shoulder rotations</label></li>
+                <li><input type="checkbox" id="mon2"><label for="mon2">Bench Press – 4×6–8</label></li>
+                <li><input type="checkbox" id="mon3"><label for="mon3">Incline Dumbbell Press – 3×10</label></li>
+                <li><input type="checkbox" id="mon4"><label for="mon4">Overhead Press – 3×8</label></li>
+                <li><input type="checkbox" id="mon5"><label for="mon5">Dips / Close-Grip Push-Ups – 3×12</label></li>
+                <li><input type="checkbox" id="mon6"><label for="mon6">Lateral Raises – 3×15</label></li>
+                <li><input type="checkbox" id="mon7"><label for="mon7">Triceps Rope Pushdown – 3×12</label></li>
+                <li><input type="checkbox" id="mon8"><label for="mon8">Sprint Finisher: 6×100m (90s rest)</label></li>
+                <li><input type="checkbox" id="mon9"><label for="mon9">Cooldown: 5 min light jog</label></li>
+            </ul>
+        </div>
+
+        <div class="day-card">
+            <h2>TUESDAY</h2>
+            <h3>Pull + Core + Cardio</h3>
+            <ul>
+                <li><input type="checkbox" id="tue1"><label for="tue1">Warm-up: 5 min row or jump rope</label></li>
+                <li><input type="checkbox" id="tue2"><label for="tue2">Deadlift – 3×5</label></li>
+                <li><input type="checkbox" id="tue3"><label for="tue3">Barbell Row – 3×8</label></li>
+                <li><input type="checkbox" id="tue4"><label for="tue4">Lat Pulldown / Pull-ups – 3×8</label></li>
+                <li><input type="checkbox" id="tue5"><label for="tue5">Seated Cable Row – 3×10</label></li>
+                <li><input type="checkbox" id="tue6"><label for="tue6">Bicep Curls – 3×12</label></li>
+                <li><input type="checkbox" id="tue7"><label for="tue7">Core Circuit: 3 rounds (Plank, Leg Raises, Side Plank)</label></li>
+                <li><input type="checkbox" id="tue8"><label for="tue8">Cardio: 20 min incline treadmill walk</label></li>
+            </ul>
+        </div>
+
+        <div class="day-card">
+            <h2>WEDNESDAY</h2>
+            <h3>Legs + Sprint</h3>
+            <ul>
+                <li><input type="checkbox" id="wed1"><label for="wed1">Warm-up: Dynamic stretches + 5 min bike</label></li>
+                <li><input type="checkbox" id="wed2"><label for="wed2">Back Squat – 4×6–8</label></li>
+                <li><input type="checkbox" id="wed3"><label for="wed3">Romanian Deadlift – 3×8</label></li>
+                <li><input type="checkbox" id="wed4"><label for="wed4">Walking Lunges – 3×12 each leg</label></li>
+                <li><input type="checkbox" id="wed5"><label for="wed5">Leg Press – 3×10</label></li>
+                <li><input type="checkbox" id="wed6"><label for="wed6">Calf Raises – 4×20</label></li>
+                <li><input type="checkbox" id="wed7"><label for="wed7">Sprint Finisher: 10×50m sprints (45s rest)</label></li>
+            </ul>
+        </div>
+
+        <div class="day-card">
+            <h2>THURSDAY</h2>
+            <h3>Active Recovery + Push-ups</h3>
+            <ul>
+                <li><input type="checkbox" id="thu1"><label for="thu1">7 km brisk walk</label></li>
+                <li><input type="checkbox" id="thu2"><label for="thu2">Stretch 15 min</label></li>
+                <li><input type="checkbox" id="thu3"><label for="thu3">Push-up Challenge: 4 sets × Max reps</label></li>
+            </ul>
+        </div>
+
+        <div class="day-card">
+            <h2>FRIDAY</h2>
+            <h3>Upper Body Volume + HIIT</h3>
+            <ul>
+                <li><input type="checkbox" id="fri1"><label for="fri1">Warm-up: 5 min jog</label></li>
+                <li><input type="checkbox" id="fri2"><label for="fri2">Incline Barbell Bench – 3×10</label></li>
+                <li><input type="checkbox" id="fri3"><label for="fri3">Pull-ups – 3×max</label></li>
+                <li><input type="checkbox" id="fri4"><label for="fri4">Arnold Press – 3×10</label></li>
+                <li><input type="checkbox" id="fri5"><label for="fri5">Chest Fly – 3×12</label></li>
+                <li><input type="checkbox" id="fri6"><label for="fri6">Bicep Curl + Tricep Extension Superset – 3×12 each</label></li>
+                <li><input type="checkbox" id="fri7"><label for="fri7">HIIT Finisher: 10 min</label></li>
+            </ul>
+        </div>
+
+        <div class="day-card">
+            <h2>SATURDAY</h2>
+            <h3>Full Body + Cardio</h3>
+            <ul>
+                <li><input type="checkbox" id="sat1"><label for="sat1">Warm-up: 5 min bike + mobility</label></li>
+                <li><input type="checkbox" id="sat2"><label for="sat2">Deadlift (heavy) – 3×3</label></li>
+                <li><input type="checkbox" id="sat3"><label for="sat3">Bench Press (light) – 3×10</label></li>
+                <li><input type="checkbox" id="sat4"><label for="sat4">Front Squat / Goblet Squat – 3×10</label></li>
+                <li><input type="checkbox" id="sat5"><label for="sat5">Pull-ups or Inverted Rows – 3×max</label></li>
+                <li><input type="checkbox" id="sat6"><label for="sat6">Farmer’s Carry – 3×30 m</label></li>
+                <li><input type="checkbox" id="sat7"><label for="sat7">Cardio: 20–30 min run or cycling</label></li>
+            </ul>
+        </div>
+        
+        <div class="day-card">
+            <h2>SUNDAY</h2>
+            <h3>Rest / Light Walk</h3>
+            <ul>
+                <li><input type="checkbox" id="sun1"><label for="sun1">Optional 3 km walk</label></li>
+                <li><input type="checkbox" id="sun2"><label for="sun2">Foam roll, stretch, and hydrate</label></li>
+            </ul>
+        </div>
+
+    </main>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
